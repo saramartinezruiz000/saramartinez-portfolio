@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es" class="light scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Martinez Ruiz | Data & AI Automation</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500;1,6..72,600;1,6..72,700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#ebbac1",
+                      "on-tertiary-fixed-variant": "#4e425d",
+                      "tertiary": "#645773",
+                      "on-background": "#191c1d",
+                      "secondary": "#5f5e5e",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "primary": "#785258",
+                      "tertiary-fixed-dim": "#d1c0e1",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#504445",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#2e3132",
+                      "surface-container-lowest": "#ffffff",
+                      "background": "#f8f9fa",
+                      "tertiary-container": "#7d6f8c",
+                      "secondary-container": "#e4e2e1",
+                      "surface-tint": "#7a545b",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e1e3e4",
+                      "outline-variant": "#d4c2c4",
+                      "primary-fixed": "#ffd9de",
+                      "on-secondary-container": "#656464",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#edeeef",
+                      "on-primary-container": "#fffbff",
+                      "on-surface": "#191c1d",
+                      "on-tertiary": "#ffffff",
+                      "outline": "#827475",
+                      "inverse-on-surface": "#f0f1f2",
+                      "secondary-fixed": "#e4e2e1",
+                      "on-secondary-fixed-variant": "#474747",
+                      "on-tertiary-container": "#fffbff",
+                      "on-primary-fixed-variant": "#603d43",
+                      "secondary-fixed-dim": "#c8c6c6",
+                      "surface-dim": "#d9dadb",
+                      "surface-bright": "#f8f9fa",
+                      "surface": "#f8f9fa",
+                      "surface-container-low": "#f3f4f5",
+                      "on-primary-fixed": "#2f1319",
+                      "surface-container-highest": "#e1e3e4",
+                      "inverse-primary": "#ebbac1",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#eddcfe",
+                      "surface-container-high": "#e7e8e9",
+                      "on-tertiary-fixed": "#21172f",
+                      "on-secondary": "#ffffff",
+                      "primary-container": "#936a71"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.5rem",
+                      "lg": "1rem",
+                      "xl": "1.25rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Newsreader", "serif"],
+                      "body": ["Inter", "sans-serif"],
+                      "label": ["Inter", "sans-serif"]
+              }
+            },
+          }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #191c1d;
+            font-family: 'Inter', sans-serif;
+            min-height: max(884px, 100dvh);
+            overflow-x: hidden;
+        }
+        .editorial-headline {
+            font-family: 'Newsreader', serif;
+            font-style: italic;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .modal-content {
+            transition: transform 0.3s ease;
+            transform: scale(0.95);
+        }
+
+        .modal.active .modal-content {
+            transform: scale(1);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+    <!-- Top Navigation -->
+    <header class="fixed top-0 w-full z-40 bg-[#f8f9fa]/80 backdrop-blur-xl shadow-xl shadow-[#191c1d]/5">
+        <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary text-2xl" data-icon="data_object">data_object</span>
+                <span class="text-2xl font-headline italic tracking-tight text-on-surface">Sara Martinez Ruiz</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-12">
+                <a class="font-body uppercase tracking-widest text-xs text-secondary transition-opacity duration-300 hover:text-primary font-semibold" href="#hero">Inicio</a>
+                <a class="font-body uppercase tracking-widest text-xs text-secondary transition-opacity duration-300 hover:text-primary font-semibold" href="#about">Sobre mí</a>
+                <a class="font-body uppercase tracking-widest text-xs text-secondary transition-opacity duration-300 hover:text-primary font-semibold" href="#projects">Portafolio</a>
+            </div>
+            <a href="#contact" class="font-headline italic font-medium text-primary hover:opacity-70 transition-opacity duration-300 text-lg">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="pt-32">
+        <!-- Hero Section -->
+        <section id="hero" class="max-w-7xl mx-auto px-8 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12 items-center min-h-[70vh]">
+            <div class="md:col-span-7 order-2 md:order-1">
+                <div class="space-y-8">
+                    <span class="font-body text-secondary tracking-[0.2em] uppercase text-xs block mb-4 flex items-center gap-2">
+                        <span class="inline-block px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full">
+                            Disponible para Consultoría B2B
+                        </span>
+                    </span>
+                    <h1 class="editorial-headline text-5xl md:text-7xl lg:text-8xl text-on-surface leading-[1.1] tracking-tight">
+                        Ingeniería en <span class="text-primary tracking-tight block ml-4">Datos & Automatización</span>
+                    </h1>
+                    <p class="font-body text-lg md:text-xl text-secondary max-w-xl leading-relaxed">
+                        Transformo cuellos de botella empresariales en flujos de datos inteligentes y aplicaciones SaaS robustas. Construyo desde arquitecturas de bases de datos relacionales (Supabase/PostgreSQL) hasta sistemas web completos e integraciones de Inteligencia Artificial que automatizan tus operaciones.
+                    </p>
+                    <div class="pt-6 flex flex-wrap gap-6 items-center">
+                        <a href="#projects" class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-xl font-medium tracking-wide shadow-xl shadow-primary/10 hover:scale-[0.98] transition-all duration-200">
+                            Ver Portafolio
+                        </a>
+                        <a href="#about" class="text-primary font-medium flex items-center gap-2 group">
+                            <span>Conóceme más</span>
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:col-span-5 order-1 md:order-2 relative">
+                <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low shadow-2xl shadow-on-surface/5 flex items-center justify-center p-8">
+                    <img src="./foto_sara.png" onerror="this.onerror=null; this.src='./foto_sara.jpg';" alt="Sara Martinez Ruiz" class="w-full h-full object-cover grayscale mix-blend-multiply opacity-90 transition-transform duration-700 hover:scale-105 border-transparent">
+                    <div class="absolute inset-0 bg-primary/5"></div>
+                </div>
+                <!-- Asymmetric Decorative Element -->
+                <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-tertiary-fixed rounded-full -z-10 opacity-30 blur-2xl"></div>
+            </div>
+        </section>
+
+        <!-- About Bento Grid -->
+        <section id="about" class="max-w-7xl mx-auto px-8 md:px-12 mt-40">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Bento Item 1: Large Intro -->
+                <div class="md:col-span-2 bg-surface-container-lowest p-12 rounded-xl flex flex-col justify-between min-h-[400px] shadow-sm">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="psychology">psychology</span>
+                    <h2 class="editorial-headline text-3xl md:text-4xl text-on-surface leading-snug">
+                        "Me apasiona transformar la complejidad tecnológica en soluciones modernas, eficientes y con un impacto de negocio real y medible."
+                    </h2>
+                    <p class="mt-8 text-secondary text-lg leading-relaxed max-w-2xl">
+                        A lo largo de mi carrera y formación técnica (con especializaciones en desarrollo moderno, SQL y Power BI), he consolidado una gran habilidad para estructurar bases de datos relacionales seguras y construir plataformas SaaS robustas y optimizadas (PWAs) que resuelven problemas operativos reales.
+                    </p>
+                </div>
+                <!-- Bento Item 2: Focus -->
+                <div class="bg-surface-container p-8 rounded-xl flex flex-col justify-center text-center shadow-sm relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-surface-container-low opacity-50"></div>
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6 mx-auto relative z-10" data-icon="hub">hub</span>
+                    <h3 class="font-headline italic text-2xl mb-4 relative z-10">Desarrollo & Automatización</h3>
+                    <p class="text-secondary text-sm leading-relaxed relative z-10">
+                        Integro desarrollo Full-Stack moderno (Next.js, React, Supabase) con la automatización de flujos inteligentes (n8n) e Inteligencia Artificial Generativa.
+                    </p>
+                </div>
+                <!-- Bento Item 3: Skills / Capability Chips -->
+                <div class="md:col-span-3 bg-surface-container-low p-12 rounded-xl shadow-sm text-center">
+                    <h3 class="font-body text-secondary tracking-widest uppercase text-sm mb-8">Tech Stack Principal</h3>
+                    <div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+                        <span class="px-6 py-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-medium tracking-wide flex items-center">
+                            <span class="material-symbols-outlined text-lg mr-2" data-icon="database">database</span> SQL / PostgreSQL / Supabase
+                        </span>
+                        <span class="px-6 py-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-medium tracking-wide flex items-center">
+                            <span class="material-symbols-outlined text-lg mr-2" data-icon="code">code</span> Next.js / React / TypeScript
+                        </span>
+                        <span class="px-6 py-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-medium tracking-wide flex items-center">
+                            <span class="material-symbols-outlined text-lg mr-2" data-icon="pie_chart">pie_chart</span> Power BI / DAX
+                        </span>
+                        <span class="px-6 py-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-medium tracking-wide flex items-center">
+                            <span class="material-symbols-outlined text-lg mr-2" data-icon="account_tree">account_tree</span> n8n Automation
+                        </span>
+                        <span class="px-6 py-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-medium tracking-wide flex items-center">
+                            <span class="material-symbols-outlined text-lg mr-2" data-icon="smart_toy">smart_toy</span> APIs / LangChain / GenAI
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="max-w-7xl mx-auto px-8 md:px-12 mt-40">
+            <div class="text-center mb-16">
+                <span class="font-body text-secondary tracking-[0.2em] uppercase text-xs block mb-4">Casos de Uso B2B</span>
+                <h2 class="editorial-headline text-4xl md:text-5xl text-on-surface">Portafolio Híbrido</h2>
+                <p class="text-secondary mt-4 max-w-2xl mx-auto">Desarrollo de Software SaaS, Automatización de Procesos con IA e Ingeniería de Datos.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project Card 1: Autonomous AI Concierge -->
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_12px_40px_rgb(0,0,0,0.08)] transition-all duration-300 flex flex-col cursor-pointer border border-transparent hover:border-outline-variant/30 group" onclick="openModal('modal1')">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6 bg-surface-container-low p-4 rounded-full w-fit">forum</span>
+                    <h3 class="font-headline italic text-2xl text-on-surface mb-3">Autonomous AI Concierge</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-8 flex-grow">Arquitectura corporativa de Micro-Agentes en n8n. Integra Gemini 1.5 Pro, PostgreSQL y Evolution API para WhatsApp.</p>
+                    <button class="font-body text-xs uppercase tracking-widest text-primary font-medium flex items-center mt-auto">
+                        Ver Detalles <span class="material-symbols-outlined text-sm ml-2 transform group-hover:translate-x-1 transition-transform">east</span>
+                    </button>
+                </div>
+
+                <!-- Project Card 2: Churn Analytics -->
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_12px_40px_rgb(0,0,0,0.08)] transition-all duration-300 flex flex-col cursor-pointer border border-transparent hover:border-outline-variant/30 group" onclick="openModal('modal2')">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6 bg-surface-container-low p-4 rounded-full w-fit">donut_large</span>
+                    <h3 class="font-headline italic text-2xl text-on-surface mb-3">Churn Analytics Dashboard</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-8 flex-grow">Modelado relacional en PowerBI conectado a un Datawarehouse SQL. Monitoreo predictivo de la rotación de clientes.</p>
+                    <button class="font-body text-xs uppercase tracking-widest text-primary font-medium flex items-center mt-auto">
+                        Ver Detalles <span class="material-symbols-outlined text-sm ml-2 transform group-hover:translate-x-1 transition-transform">east</span>
+                    </button>
+                </div>
+
+                <!-- Project Card 3: Automated ETL -->
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_12px_40px_rgb(0,0,0,0.08)] transition-all duration-300 flex flex-col cursor-pointer border border-transparent hover:border-outline-variant/30 group" onclick="openModal('modal3')">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6 bg-surface-container-low p-4 rounded-full w-fit">account_tree</span>
+                    <h3 class="font-headline italic text-2xl text-on-surface mb-3">Automated ETL Pipeline</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-8 flex-grow">Scripts de ingeniería de datos usando Python (Pandas). Automatiza la limpieza y carga de datos crudos nocturnos a PostgreSQL.</p>
+                    <button class="font-body text-xs uppercase tracking-widest text-primary font-medium flex items-center mt-auto">
+                        Ver Detalles <span class="material-symbols-outlined text-sm ml-2 transform group-hover:translate-x-1 transition-transform">east</span>
+                    </button>
+                </div>
+
+                <!-- Project Card 4: Obrax Control de Obra -->
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_12px_40px_rgb(0,0,0,0.08)] transition-all duration-300 flex flex-col cursor-pointer border border-transparent hover:border-outline-variant/30 group" onclick="openModal('modal4')">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6 bg-surface-container-low p-4 rounded-full w-fit">construction</span>
+                    <h3 class="font-headline italic text-2xl text-on-surface mb-3">Obrax: Control de Obra y Rendimientos</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-8 flex-grow">PWA y SaaS multi-inquilino para constructoras. Gestión de rendimientos de materiales, inventario físico, control de operarios e integración de pagos con Wompi.</p>
+                    <button class="font-body text-xs uppercase tracking-widest text-primary font-medium flex items-center mt-auto">
+                        Ver Detalles <span class="material-symbols-outlined text-sm ml-2 transform group-hover:translate-x-1 transition-transform">east</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="max-w-4xl mx-auto px-8 md:px-12 mt-40 mb-20 text-center">
+            <div class="bg-surface-container p-12 md:p-16 rounded-xl border border-outline-variant/30 relative overflow-hidden">
+                <!-- Soft glow behind -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-primary-fixed rounded-full opacity-20 blur-3xl -z-10"></div>
+                <h2 class="editorial-headline text-4xl md:text-5xl mb-6 relative z-10">¿Listo para automatizar tu negocio?</h2>
+                <p class="text-secondary text-lg mb-10 max-w-xl mx-auto relative z-10">
+                    Ya sea que necesites migrar terabytes de datos a dashboards inteligentes en PowerBI, o reemplazar procesos repetitivos con Chatbots Híbridos.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6 relative z-10">
+                    <a href="mailto:smartinezruiz644@gmail.com" class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-medium py-4 px-8 rounded-xl shadow-xl shadow-primary/10 hover:scale-[0.98] transition-all flex items-center w-full sm:w-auto justify-center">
+                        <span class="material-symbols-outlined mr-3 text-lg">mail</span> smartinezruiz644@gmail.com
+                    </a>
+                    <a href="https://wa.me/573133783221" target="_blank" class="bg-surface-container-lowest text-primary font-medium py-4 px-8 rounded-xl border border-outline-variant hover:bg-surface-container-low transition-all flex items-center w-full sm:w-auto justify-center">
+                        <i class="fab fa-whatsapp mr-3 text-xl text-green-600"></i> +57 313 378 3221
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-surface-container-low mt-32">
+        <div class="flex flex-col md:flex-row justify-between items-center px-12 py-12 w-full max-w-7xl mx-auto">
+            <div class="mb-8 md:mb-0 text-center md:text-left">
+                <p class="font-body text-sm leading-relaxed text-secondary">
+                    © 2026 Sara Martinez Ruiz.<br> Data & Automation Engineer (Colombia).
+                </p>
+            </div>
+            <div class="flex items-center justify-center space-x-10">
+                <a class="font-body text-sm text-secondary hover:text-primary transition-colors underline decoration-primary/50 underline-offset-4" href="https://www.linkedin.com/in/sara-martinez-ruiz" target="_blank">LinkedIn</a>
+                <a class="font-body text-sm text-secondary hover:text-primary transition-colors underline decoration-primary/50 underline-offset-4" href="https://github.com/saramartinezruiz000" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal fixed inset-0 bg-[#191c1d]/40 backdrop-blur-md z-50 invisible opacity-0 flex items-center justify-center p-4">
+        <div class="modal-content bg-surface-container-lowest rounded-xl p-8 md:p-12 max-w-2xl w-full relative shadow-[0_20px_60px_rgba(0,0,0,0.1)] border border-outline-variant/20">
+            <button onclick="closeModal('modal1')" class="absolute top-6 right-6 text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="mb-8">
+                <span class="font-body text-secondary tracking-widest uppercase text-xs">WhatsApp Bot</span>
+                <h3 class="editorial-headline text-4xl text-on-surface mt-2 mb-6">Autonomous AI Concierge</h3>
+            </div>
+            <div class="space-y-6 text-on-surface-variant font-body">
+                <p><strong class="text-on-surface font-semibold">El Problema:</strong> Las empresas pierden tiempo valioso escalando requerimientos manuales de clientes y empleados por WhatsApp.</p>
+                <p><strong class="text-on-surface font-semibold">La Solución:</strong> Implementé un orquestador en n8n conectado vía Webhook nativo. Un modelo LLM (Gemini 1.5 Pro) analiza la intención y enruta el mensaje hacia Sub-Agentes especializados.</p>
+                <p>El sistema cuenta con "Tools Calling" que valida credenciales cifradas directamente usando scripts JavaScript en memoria, deteniendo ataques por fuerza bruta al instante.</p>
+                <div class="pt-4 border-t border-outline-variant/30 mt-6">
+                    <span class="font-body text-xs uppercase tracking-widest text-secondary block mb-4">Tecnologías Usadas</span>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">n8n</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Gen AI</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">JS ES6</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Evolution API</span>
+                    </div>
+                </div>
+                <a href="https://github.com/saramartinezruiz000/ai-whatsapp-concierge-system" target="_blank" class="mt-8 inline-flex items-center justify-center bg-surface-container-highest text-primary hover:bg-surface-variant px-6 py-3 rounded-lg font-medium transition-all w-full text-sm">
+                    Ver Repositorio Oficial en GitHub <span class="material-symbols-outlined ml-2 text-sm">open_in_new</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal fixed inset-0 bg-[#191c1d]/40 backdrop-blur-md z-50 invisible opacity-0 flex items-center justify-center p-4">
+        <div class="modal-content bg-surface-container-lowest rounded-xl p-8 md:p-12 max-w-2xl w-full relative shadow-[0_20px_60px_rgba(0,0,0,0.1)] border border-outline-variant/20">
+            <button onclick="closeModal('modal2')" class="absolute top-6 right-6 text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="mb-8">
+                <span class="font-body text-secondary tracking-widest uppercase text-xs">Business Intelligence</span>
+                <h3 class="editorial-headline text-4xl text-on-surface mt-2 mb-6">Churn Analytics Dashboard</h3>
+            </div>
+            <div class="space-y-6 text-on-surface-variant font-body">
+                <p><strong class="text-on-surface font-semibold">El Problema:</strong> Falta de visibilidad ejecutiva sobre rotación de clientes.</p>
+                <p><strong class="text-on-surface font-semibold">La Solución:</strong> Modelado matemático en Power BI utilizando el modelo de Estrella (Star Schema) conectado a bases SQL. Creación de cálculos DAX avanzados (YTD, Inteligencia de Tiempo, Cohortes).</p>
+                <a href="https://github.com/saramartinezruiz000/churn-analytics-b2b" target="_blank" class="mt-8 inline-flex items-center justify-center bg-surface-container-highest text-primary hover:bg-surface-variant px-6 py-3 rounded-lg font-medium transition-all w-full text-sm">
+                    Ver Repositorio de Churn Analytics <span class="material-symbols-outlined ml-2 text-sm">open_in_new</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal fixed inset-0 bg-[#191c1d]/40 backdrop-blur-md z-50 invisible opacity-0 flex items-center justify-center p-4">
+        <div class="modal-content bg-surface-container-lowest rounded-xl p-8 md:p-12 max-w-2xl w-full relative shadow-[0_20px_60px_rgba(0,0,0,0.1)] border border-outline-variant/20">
+            <button onclick="closeModal('modal3')" class="absolute top-6 right-6 text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="mb-8">
+                <span class="font-body text-secondary tracking-widest uppercase text-xs">Data Engineering</span>
+                <h3 class="editorial-headline text-4xl text-on-surface mt-2 mb-6">Automated Data ETL</h3>
+            </div>
+            <div class="space-y-6 text-on-surface-variant font-body">
+                <p><strong class="text-on-surface font-semibold">El Problema:</strong> Pérdida de horas limpiando datos sucios de archivos CSV mal formateados.</p>
+                <p><strong class="text-on-surface font-semibold">La Solución:</strong> Script en Python ejecutado mediante Tareas Programadas. La librería Pandas fusiona e inspecciona datos nulos, normaliza tipos de moneda, y SQLAlchemy carga masivamente directo a PostgreSQL.</p>
+                <a href="https://github.com/saramartinezruiz000/churn-analytics-b2b" target="_blank" class="mt-8 inline-flex items-center justify-center bg-surface-container-highest text-primary hover:bg-surface-variant px-6 py-3 rounded-lg font-medium transition-all w-full text-sm">
+                    Ver Repositorio End-to-End <span class="material-symbols-outlined ml-2 text-sm">open_in_new</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal4" class="modal fixed inset-0 bg-[#191c1d]/40 backdrop-blur-md z-50 invisible opacity-0 flex items-center justify-center p-4">
+        <div class="modal-content bg-surface-container-lowest rounded-xl p-8 md:p-12 max-w-2xl w-full relative shadow-[0_20px_60px_rgba(0,0,0,0.1)] border border-outline-variant/20">
+            <button onclick="closeModal('modal4')" class="absolute top-6 right-6 text-secondary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="mb-8">
+                <span class="font-body text-secondary tracking-widest uppercase text-xs">SaaS Platform</span>
+                <h3 class="editorial-headline text-4xl text-on-surface mt-2 mb-6">Obrax: Control de Obra y Rendimientos</h3>
+            </div>
+            <div class="space-y-6 text-on-surface-variant font-body">
+                <p><strong class="text-on-surface font-semibold">El Problema:</strong> Las constructoras e ingenieros suelen reportar consumos y rendimientos de obra de forma manual o en planillas desorganizadas, dificultando el control de materiales, activos fijos y presupuestos en tiempo real.</p>
+                <p><strong class="text-on-surface font-semibold">La Solución:</strong> Diseñé y desarrollé **Obrax**, un sistema SaaS completo y Progressive Web App (PWA) de alto rendimiento. Permite registrar avances diarios directamente en obra, alertar sobre sobreconsumo según recetas de obra predefinidas, controlar el stock físico de insumos y activos, y simular diferentes roles organizacionales (SuperAdmin, Admin de Constructora y Gerente de Proyecto).</p>
+                <p>El sistema incluye una pasarela de pagos integrada de **Wompi** para cobros recurrentes automáticos y almacenamiento local para capacidades de sincronización offline.</p>
+                <div class="pt-4 border-t border-outline-variant/30 mt-6">
+                    <span class="font-body text-xs uppercase tracking-widest text-secondary block mb-4">Tecnologías Usadas</span>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Next.js / React</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">TypeScript</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Tailwind CSS</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Supabase DB & Auth</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">Wompi Gateway API</span>
+                        <span class="px-3 py-1 bg-surface-container-low text-secondary rounded text-xs font-medium">PWA Offline Sinc</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                    <a href="https://github.com/saramartinezruiz000/obrax-control-obra" target="_blank" class="inline-flex items-center justify-center bg-surface-container-highest text-primary hover:bg-surface-variant px-6 py-3 rounded-lg font-medium transition-all w-full text-sm">
+                        Código en GitHub <span class="material-symbols-outlined ml-2 text-sm">open_in_new</span>
+                    </a>
+                    <a href="https://obrax-control-obra.netlify.app" target="_blank" class="inline-flex items-center justify-center bg-primary text-on-primary hover:bg-primary-container px-6 py-3 rounded-lg font-medium transition-all w-full text-sm shadow-xl shadow-primary/10">
+                        Demo en Vivo <span class="material-symbols-outlined ml-2 text-sm">open_in_new</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('invisible', 'opacity-0');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('opacity-0');
+            modal.classList.remove('active');
+            setTimeout(() => {
+                modal.classList.add('invisible');
+            }, 300);
+            document.body.style.overflow = ''; // Restore background scrolling
+        }
+
+        window.onclick = function (event) {
+            if (event.target.classList.contains('modal')) {
+                closeModal(event.target.id);
+            }
+        }
+        
+        // Escape key to close modals
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                const activeModal = document.querySelector('.modal.active');
+                if (activeModal) {
+                    closeModal(activeModal.id);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
