@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Sara Martinez Ruiz | Hoja de Vida</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500;1,6..72,600;1,6..72,700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#785258",
+                "secondary": "#5f5e5e",
+                "background": "#f8f9fa",
+                "surface": "#ffffff",
+                "outline-variant": "#d4c2c4",
+                "on-surface": "#191c1d"
+              },
+              fontFamily: {
+                "headline": ["Newsreader", "serif"],
+                "body": ["Inter", "sans-serif"]
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #191c1d;
+            font-family: 'Inter', sans-serif;
+        }
+        .editorial-headline {
+            font-family: 'Newsreader', serif;
+            font-style: italic;
+        }
+        
+        /* Estilos de Impresión */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .cv-page {
+                box-shadow: none !important;
+                border: none !important;
+                padding: 1.5cm !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                min-height: 100% !important;
+            }
+            /* Quitar cabeceras y pies de página predeterminados del navegador */
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen py-10 flex flex-col items-center">
+
+    <!-- Barra de acciones (No se imprime) -->
+    <div class="no-print w-full max-w-4xl px-6 mb-6 flex justify-between items-center">
+        <a href="./index.html" class="flex items-center text-primary font-medium hover:opacity-75 transition-opacity">
+            <span class="material-symbols-outlined mr-2">arrow_back</span>
+            <span>Volver al Portafolio</span>
+        </a>
+        <button onclick="window.print()" class="bg-primary text-white px-5 py-2.5 rounded-lg font-medium hover:opacity-90 transition-opacity shadow-lg shadow-primary/10 flex items-center">
+            <span class="material-symbols-outlined mr-2">print</span>
+            <span>Imprimir / Guardar como PDF</span>
+        </button>
+    </div>
+
+    <!-- Contenedor de la Hoja de Vida (A4 físico) -->
+    <div class="cv-page bg-white w-full max-w-4xl p-12 md:p-16 shadow-2xl rounded-xl border border-outline-variant/30 grid grid-cols-1 md:grid-cols-12 gap-10 text-on-surface relative">
+        
+        <!-- Línea divisoria vertical sutil en pantallas grandes -->
+        <div class="hidden md:block absolute left-[32%] top-16 bottom-16 w-[1px] bg-outline-variant/30"></div>
+
+        <!-- COLUMNA IZQUIERDA (Contacto, Educación, Skills, Idiomas) - span-4 (33% aprox) -->
+        <div class="md:col-span-4 space-y-8 pr-2 relative z-10">
+            
+            <!-- Encabezado / Nombre (Móvil) -->
+            <div class="md:hidden border-b border-outline-variant/30 pb-6">
+                <h1 class="editorial-headline text-4xl text-primary leading-tight">Sara Martinez Ruiz</h1>
+                <p class="font-body text-secondary text-sm tracking-widest uppercase mt-2">Ingeniería en Datos & Automatización</p>
+            </div>
+
+            <!-- Datos de contacto -->
+            <div class="space-y-4 pt-4 md:pt-0">
+                <h3 class="font-headline italic text-xl text-primary border-b border-outline-variant/20 pb-2">Contacto</h3>
+                <ul class="space-y-3 text-xs text-secondary leading-relaxed">
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">mail</span>
+                        <a href="mailto:smartinezruiz644@gmail.com" class="hover:text-primary transition-colors">smartinezruiz644@gmail.com</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">call</span>
+                        <span>+57 313 378 3221</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">language</span>
+                        <a href="https://portafoliosaramr.netlify.app" target="_blank" class="hover:text-primary transition-colors">portafoliosaramr.netlify.app</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                        <span>Colombia</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="fab fa-linkedin text-primary text-base"></span>
+                        <a href="https://www.linkedin.com/in/sara-martinez-ruiz" target="_blank" class="hover:text-primary transition-colors">linkedin.com/in/sara-martinez-ruiz</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="fab fa-github text-primary text-base"></span>
+                        <a href="https://github.com/saramartinezruiz000" target="_blank" class="hover:text-primary transition-colors">github.com/saramartinezruiz000</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Habilidades Técnicas -->
+            <div class="space-y-4">
+                <h3 class="font-headline italic text-xl text-primary border-b border-outline-variant/20 pb-2">Habilidades</h3>
+                <div class="space-y-3">
+                    <div>
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider mb-1.5">Desarrollo Web</h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">Next.js</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">React</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">TypeScript</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider mb-1.5">Datos & IA</h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">SQL Server</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">PostgreSQL</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">Supabase</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">Power BI / DAX</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">n8n Automation</span>
+                            <span class="px-2 py-1 bg-slate-100 text-secondary text-[10px] rounded font-medium border border-outline-variant/20">APIs & LangChain</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Educación -->
+            <div class="space-y-4">
+                <h3 class="font-headline italic text-xl text-primary border-b border-outline-variant/20 pb-2">Educación</h3>
+                <div class="space-y-4">
+                    <div class="space-y-1">
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider">Ingeniería de Sistemas</h4>
+                        <p class="text-[11px] text-secondary">Institución Universitaria / Completo</p>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider">Tecnología en Análisis y Programación de Sistemas</h4>
+                        <p class="text-[11px] text-secondary">Estudios Tecnológicos</p>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider">Diplomado en Power BI y SQL</h4>
+                        <p class="text-[11px] text-secondary">Formación Continua Especializada</p>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="font-body text-xs font-bold text-on-surface uppercase tracking-wider">Bachiller Académico</h4>
+                        <p class="text-[11px] text-secondary">I.E. José Antonio Galán</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Idiomas -->
+            <div class="space-y-3">
+                <h3 class="font-headline italic text-xl text-primary border-b border-outline-variant/20 pb-2">Idiomas</h3>
+                <div class="flex justify-between items-center text-xs text-secondary">
+                    <span class="font-semibold text-on-surface">Español</span>
+                    <span>Nativo</span>
+                </div>
+                <div class="flex justify-between items-center text-xs text-secondary">
+                    <span class="font-semibold text-on-surface">Inglés</span>
+                    <span>A2 (Nivel básico-intermedio)</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- COLUMNA DERECHA (Perfil, Experiencia laboral) - span-8 (66% aprox) -->
+        <div class="md:col-span-8 space-y-8 md:pl-6 relative z-10">
+            
+            <!-- Encabezado / Nombre (Pantalla grande) -->
+            <div class="hidden md:block">
+                <h1 class="editorial-headline text-5xl md:text-6xl text-primary leading-tight">Sara Martinez Ruiz</h1>
+                <p class="font-body text-secondary text-sm tracking-widest uppercase mt-2">Ingeniería en Datos & Automatización</p>
+            </div>
+
+            <!-- Perfil Profesional -->
+            <div class="space-y-3">
+                <h3 class="font-headline italic text-2xl text-primary border-b border-outline-variant/20 pb-2">Perfil Profesional</h3>
+                <p class="text-xs text-secondary leading-relaxed">
+                    Ingeniera de Sistemas y Tecnóloga en Análisis y Programación con experiencia en desarrollo de software full-stack, ingeniería de datos y automatización de procesos empresariales con Inteligencia Artificial. Especializada en la estructuración de bases de datos relacionales seguras (Supabase/SQL), la creación de dashboards analíticos (Power BI) y la optimización de flujos de trabajo inteligentes con n8n. Orientada a simplificar la complejidad tecnológica y crear soluciones de software que aporten valor real y medible.
+                </p>
+            </div>
+
+            <!-- Experiencia Laboral -->
+            <div class="space-y-5">
+                <h3 class="font-headline italic text-2xl text-primary border-b border-outline-variant/20 pb-2">Experiencia Profesional</h3>
+                
+                <div class="space-y-6">
+                    
+                    <!-- Puesto 1: Freelance -->
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-body text-sm font-bold text-on-surface uppercase tracking-wider">Desarrolladora Web & automatización (Freelance)</h4>
+                                <p class="text-xs text-primary font-medium italic">Proyectos Internacionales / Remoto</p>
+                            </div>
+                            <span class="text-[10px] bg-slate-100 text-secondary px-2.5 py-1 rounded font-semibold border border-outline-variant/20 shrink-0">2024 - Presente</span>
+                        </div>
+                        <ul class="list-disc list-outside pl-4 text-xs text-secondary space-y-1.5 leading-relaxed">
+                            <li>Diseño y desarrollo de soluciones de software por proyectos integrando bases de datos y flujos lógicos automáticos.</li>
+                            <li>Creación e integración de agentes autónomos de Inteligencia Artificial (ej. sistemas de chat automatizados para WhatsApp) utilizando **n8n**, APIs y modelos de lenguaje a gran escala (**Gemini 1.5 Pro, OpenAI**).</li>
+                            <li>Modelado matemático de bases de datos relacionales y scripts de limpieza de datos en Python (**Pandas**) y SQLAlchemy conectados a base de datos PostgreSQL.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Puesto 2: Innovacon -->
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-body text-sm font-bold text-on-surface uppercase tracking-wider">Desarrolladora de Sitios Web</h4>
+                                <p class="text-xs text-primary font-medium italic">Innovacon SAS / Remoto (Cali)</p>
+                            </div>
+                            <span class="text-[10px] bg-slate-100 text-secondary px-2.5 py-1 rounded font-semibold border border-outline-variant/20 shrink-0">1 Año</span>
+                        </div>
+                        <ul class="list-disc list-outside pl-4 text-xs text-secondary space-y-1.5 leading-relaxed">
+                            <li>Desarrollo frontend y maquetación interactiva responsiva utilizando Tailwind CSS y metodologías ágiles.</li>
+                            <li>Conexión de APIs de terceros e integración de lógica dinámica para la mejora de flujos web.</li>
+                            <li>Optimización y mantenimiento de sitios web institucionales, garantizando tiempos rápidos de carga y diseño adaptado a móviles.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Puesto 3: JJ Autos -->
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-body text-sm font-bold text-on-surface uppercase tracking-wider">Administradora y Encargada de Marketing</h4>
+                                <p class="text-xs text-primary font-medium italic">JJ Autos / Presencial (Pereira - Av. 30 de Agosto)</p>
+                            </div>
+                            <span class="text-[10px] bg-slate-100 text-secondary px-2.5 py-1 rounded font-semibold border border-outline-variant/20 shrink-0">3 Años</span>
+                        </div>
+                        <ul class="list-disc list-outside pl-4 text-xs text-secondary space-y-1.5 leading-relaxed">
+                            <li>Supervisión y control administrativo del establecimiento, manejo de inventarios físicos y coordinación de relaciones comerciales.</li>
+                            <li>Diseño y ejecución de campañas de marketing digital local, incrementando la prospección de clientes potenciales y la visibilidad de marca.</li>
+                            <li>Estructuración de herramientas digitales básicas y hojas de cálculo para el análisis de ventas e historiales de clientes, optimizando el cierre de negocios.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
